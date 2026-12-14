@@ -158,3 +158,6 @@ vite.config.ts.timestamp-*
 
 # macOS
 .DS_Store
+
+# VS Code SFTP (계정 정보 포함)
+.vscode/
