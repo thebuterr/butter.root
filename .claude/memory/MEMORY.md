@@ -1,0 +1,5 @@
+- [Figma 작업 대상 페이지](feedback_figma-target-page.md) — currentPage가 #Cover라서 항상 초안 313:41을 명시해 생성
+- [기존 프레임 보존·A/B 동기화](feedback_preserve-replaced-frames.md) — 재구성 시 "이전 레이아웃"으로 보존, 스크린샷으로 잘림·여백 확인
+- [Figma MCP 함정 모음](reference_figma-mcp-gotchas.md) — swapComponent 오버라이드, 혼합 폰트, HUG, Pretendard 미로드, 스크린샷 다운로드
+- [B→A 토큰 치환표](project_ab-token-remap.md) — B 복제 후 A 색·텍스트·그리드로 바꾸는 매핑
+- [미결 후속 작업 (12/11)](project_open-items-2026-12-11.md) — 낡은 시트 복제본, Imagery 섹션, B PC 그리드, 프로토타입 연결 등
