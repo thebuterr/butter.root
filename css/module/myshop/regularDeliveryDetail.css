@@ -1,0 +1,114 @@
+.xans-myshop-orderregularmanagedetailregister .ec-base-table td.status span { font-weight:bold; color:#C12C20; }
+.xans-myshop-orderregularmanagedetailregister .ec-base-table td.status .payMethod { margin-bottom:4px; }
+
+.xans-myshop-orderregularmanagedetaillist h3.title { margin:60px 0 0; }
+.xans-myshop-orderregularmanagedetaillist .badge { display:inline-block; height:18px; margin:4px 0 0; padding:0 8px; border-radius:10px; line-height:18px; font-size:12px; font-family:"돋움","Dotum"; color:#fff; background-color:#009ffa; }
+.xans-myshop-orderregularmanagedetaillist .icoDown { display:inline-block; position:relative; top:1px; overflow:hidden; width:12px; height:12px; border-radius:50%; line-height:10px; text-indent:-9999px; }
+.xans-myshop-orderregularmanagedetaillist .icoDown:before { content:""; display:inline-block; position:absolute; top:3px; left:5px; width:4px; height:4px; background-color:#fff; }
+.xans-myshop-orderregularmanagedetaillist .icoDown:after { content:""; display:inline-block; position:absolute; bottom:1px; left:3px; width:0; height:0; border-left:4px solid transparent; border-right:4px solid transparent; border-top:4px solid #fff; }
+.xans-myshop-orderregularmanagedetaillist .datepicker { position:relative; width:120px; }
+.xans-myshop-orderregularmanagedetaillist .datepicker .fText.hasDatepicker { width:84px; margin:0 2px 0 0; }
+.xans-myshop-orderregularmanagedetaillist .datepicker .rotation { width:130px; margin:4px 0 0 -5px; text-align:center; }
+.xans-myshop-orderregularmanagedetaillist .datepicker .rotation .txtLess { font-size:11px; color:#828282; }
+.xans-myshop-orderregularmanagedetaillist .reserveNext .txtLess { font-size:11px; color:#828282; }
+.xans-myshop-orderregularmanagedetaillist ul.info { margin:30px 0 0; }
+.xans-myshop-orderregularmanagedetaillist ul.info > li { position:relative; margin:10px 0; padding:0 0 0 10px; color:#757575; }
+.xans-myshop-orderregularmanagedetaillist ul.info > li:before { content:""; display:inline-block; position:absolute; top:6px; left:0; width:4px; height:4px; border-radius:50%; background-color:#757575; }
+.xans-myshop-orderregularmanagedetaillist .ec-base-button { margin:10px 0 0; }
+.xans-myshop-orderregularmanagedetaillist h3.title + .ec-base-button { margin:-30px 0 0; }
+.xans-myshop-orderregularmanagedetaillist .ec-base-table td > .btnNormal + .btnNormal { margin-top:4px; }
+.xans-myshop-orderregularmanagedetaillist a[class^='btnNormal'] + a[class^='btnNormal'] { margin-top:4px; }
+.xans-myshop-orderregularmanagedetaillist .ec-base-table td.product ul.optionGroup > li { margin: 9px 0 0; color: #757575; line-height: 16px; }
+.xans-myshop-orderregularmanagedetaillist .ec-base-table td.product ul.optionGroup > li > strong { display: block; color: #353535; }
+
+/* 옵션변경 레이어 추가 */
+.optionModify { display:none; width:450px; color:#707070; }
+.optionModify .prdInfo { margin:0 0 10px; padding:0 0 10px; border-bottom:1px dotted #b0b1b3; line-height:1.5; }
+.optionModify .prdInfo li { color:#353535; font-weight:bold; }
+.optionModify .prdInfo li.option { color:#707070; font-weight:normal; }
+.optionModify .prdModify h4 { color:#353535; font-size:12px; }
+.optionModify .prdModify li { padding:6px 0 0; }
+.optionModify .prdModify li:after { content:""; display:block; clear:both; }
+.optionModify .prdModify li span { float:left; width:110px; margin:3px 0 0; }
+.optionModify .prdModify li select { float:right; width:294px; line-height:24px; font-size:12px; }
+.optionModify .prdModify li input[type=text] { float:right; width:284px; }
+
+/* 정기배송 가격 변경 안내 */
+.subscription { display: flex; flex-direction: column;  gap: 16px;}
+.subscription h4 { margin-top: 24px; font-size: 14px;  font-weight: 700;}
+.ec-base-box.typeNotice {  display: flex; align-items: center; border: 5px solid #f6f6f6; gap: 16px; margin: 48px 0 0; padding: 23px 27px; }
+.ec-base-box.typeNotice .information h3 { color: #2B2B2B; font-size: 13px; }
+.ec-base-box.typeNotice .information .desc { margin-top: 4px; color: #616161; font-size: 12px; line-height: 20px;}
+.ec-base-box.typeNotice .information .desc em {color: #2b2b2b; font-style: normal; }
+.ec-base-box.typeNotice .icoNotice { display: flex;align-items: center;  justify-content: center;min-width: 40px; width: 40px; height: 40px;border-radius: 40px;background: #F6F6F6; }
+.subscription .accordion-container { border-top: 2px solid #000;border-bottom: 1px solid #E5E5E5;}
+.subscription .accordion + .accordion { border-top: 1px solid #E5E5E5;}
+
+.subscription .accordion .row {display: flex;flex-direction: column;gap: 4px;}
+.subscription .accordion .row + .row { margin: 20px 0 0;}
+.subscription .accordion-header { position: relative;  padding:16px 22px 17px;}
+.subscription .accordion-title { margin-right: 60px;}
+.subscription .accordion-title .set {display: flex; gap: 4px; font-weight:700; font-size:13px;}
+.subscription .accordion-title .set .prdIcon {height: 18px;}
+.subscription .accordion-title .set + .set-item {margin: 4px 0 0;}
+.subscription .accordion-title .set-item + .set-item {margin:2px 0 0;}
+
+.subscription .accordion-title .title span { display:block; font-size:13px; line-height:20px; font-weight:700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;}
+.subscription .accordion-title .option span {display:block;  margin: 2px 0 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size:12px;  line-height:20px; color: #616161; }
+
+.subscription .accordion-title [data-tooltip] {position: relative;}
+.subscription .accordion-title [data-tooltip]::after {content: attr(data-tooltip); position: absolute; left: 0; top: 26px; color: #616161; box-shadow: 0px 0px 2px 0px rgba(0, 0, 0, 0.05), 0px 0px 20px 0px rgba(0, 0, 0, 0.12);padding: 12px;max-width: 456px; white-space: normal;font-size: 13px; line-height:20px; opacity: 0;pointer-events: none; transition: opacity 0.2s ease; background: #fff; z-index: 10;}
+.subscription .accordion-title [data-tooltip]::before {content: "";display: block;position: absolute;left: 15px; top: 21px; width: 10px;height: 5px;opacity: 0; pointer-events: none; transition: opacity 0.2s ease; background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='5' viewBox='0 0 10 5' fill='none'><path d='M0 5L5 0L10 5H0Z' fill='white'/></svg>") no-repeat center / contain;z-index: 11;}
+.subscription .accordion-title [data-tooltip]:hover::after,
+.subscription .accordion-title [data-tooltip]:hover::before { display: block; opacity: 1;}
+
+.set-toggle {margin-top: 2px;font-size: 12px;line-height: 20px;font-weight: 400;color: #616161;cursor: pointer;background: none; }
+.set-toggle::after { content:''; width: 5px; height:5px; display: inline-block; border-width: 1px 1px 0 0; border-style: solid; border-color: #616161; transform: rotate(135deg) translate(-7px, -2px);}
+.set-toggle.expanded::after {  transform: rotate(-45deg) translate(4px, 4px);}
+.set-item.hidden {display: none;}
+
+.subscription .accordion .txt {display:flex; margin: 8px 0 0; color:#2B2B2B; font-size:12px;}
+.subscription .accordion .txt li + li {margin: 4px 0 0;}
+
+.subscription .accordion-title .txt > span + span::before {content:'/'; margin:0 4px;}
+.subscription .accordion-icon { position: absolute; top: 16px; right: 22px;  cursor:pointer;}
+.subscription .accordion-icon.active {transform:rotate(180deg);}
+.subscription .accordion-content {display:none; padding:19px 20px; background-color:#F9F9F9;}
+.subscription .accordion-content.active {display:block;}
+.subscription .accordion-content .title { font-weight: 700;}
+
+.subscription .accordion .alert {padding: 16px; background: #FFF5D8;}
+.subscription .accordion .alert .title { display: flex; gap: 2px;}
+.subscription .accordion .alert .title strong {color:#1B1E26; font-size: 13px; }
+.subscription .accordion .alert ul {margin: 4px 0 0 20px;}
+.subscription .accordion .alert li {position: relative; padding: 0 0 0 20px; color:#2B2B2B; font-size: 12px; line-height: 20px;}
+.subscription .accordion .alert li::before {content: '';position: absolute;left: 8px;top: 9px;display: block;width: 3px;height: 3px; border-radius: 3px; background: #2B2B2B;}
+
+.subscription .accordion .foot {display: flex; justify-content: flex-end; gap:4px; }
+.subscription .accordion .foot .btnEm {background: #4B5164; }
+.subscription .accordion .foot .btnEm.disabled { background: #BDBDBD; pointer-events:none;}
+
+.ec-base-layer[class*='regularDeliveryApply'] {position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); bottom: unset; margin: initial; border: none;max-width: 680px;width: calc(100% - 32px); height: auto; border-radius: 4px; overflow: hidden; z-index: 1000;background: #fff;}
+.ec-base-layer[class*='regularDeliveryApply'] .header {height: 60px;margin:0; padding: 0px 16px;display: flex;align-items: center;  color: #fff;  background: #495164;}
+.ec-base-layer[class*='regularDeliveryApply'] .header > h3 {font-size:20px;}
+.ec-base-layer[class*='regularDeliveryApply'] .close { position: absolute;right: 0;top: 7px;padding: 11px 20px;cursor: pointer;}
+.ec-base-layer[class*='regularDeliveryApply'] .close a {position: relative; text-indent: 150%; font-size: 0; line-height: 0; white-space: nowrap; display: block; width: 24px;height: 24px;}
+.ec-base-layer[class*='regularDeliveryApply'] .close a::before, .ec-base-layer[class*='regularDeliveryApply'] .close a::after  { content: ' ';position: absolute;top: 2px;left: 10px;height: 20px;width: 3px;background-color: #fff;    transform: rotate(45deg);-webkit-transform: rotate(45deg);}
+.ec-base-layer[class*='regularDeliveryApply'] .close a::after { transform: rotate(-45deg);-webkit-transform: rotate(-45deg);}
+.ec-base-layer[class*='regularDeliveryApply'] .content {display: flex;padding: 16px;flex-direction: column;align-items: flex-start;gap: 16px;}
+.ec-base-layer[class*='regularDeliveryApply'] .title {padding:0;}
+.ec-base-layer[class*='regularDeliveryApply'] .title p {font-size: 14px; color:#2b2b2b; line-height: 20px;}
+
+.ec-base-layer[class*='regularDeliveryApply'] .prdInfo { border-radius: 4px;border: 1px solid #CCC;display: flex;padding: 16px;align-items: center;align-self: stretch;flex-direction: column;align-items: flex-start;}
+.ec-base-layer[class*='regularDeliveryApply'] .prdInfo li { font-size: 14px;color: #2B2B2B;line-height: 20px;}
+.ec-base-layer[class*='regularDeliveryApply'] .prdInfo + p { color: #2B2B2B;font-size: 14px;line-height: 20px;}
+
+.ec-base-layer[class*='regularDeliveryApply'] .ec-base-button { display: flex; gap: 8px; margin: 12px 0; justify-content: center; background: none; border:none; padding: 0;}
+.ec-base-layer[class*='regularDeliveryApply'] .ec-base-button [class^='btn'] { display: flex; width: 104px; height: 36px; padding: 0px 32px; justify-content: center; align-items: center; color: #fff; font-size: 14px; font-weight: 500; border-radius: 4px; border: none; box-sizing: border-box; white-space: nowrap; background: #2172EA;}
+.ec-base-layer[class*='regularDeliveryApply'] .ec-base-button [class^='btn']:hover {background: #2172EA;}
+
+.ec-base-layer[class*='regularDeliveryApply'] + .dimmed {display:none; position: fixed; top: 0; right:0; bottom:0; left:0; z-index: 999; opacity: 0.2; background: #000 !important;}
+.ec-base-layer[class*='regularDeliveryApply'] + .dimmed.show {display:block;}
+
+/* 주문서 추가항목 */
+.xans-myshop-orderregularmanagedetailorderadd .orderAddNotice { margin:10px 0 0; }
